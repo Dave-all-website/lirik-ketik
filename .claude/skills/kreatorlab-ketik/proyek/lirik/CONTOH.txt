@@ -1,0 +1,5 @@
+# Lirik untuk naskah bernama <nama> ditaruh di lirik/<nama>.txt (salin berkas ini, ganti namanya).
+# Tempel liriknya di bawah, lalu simpan. Boleh lirik lengkap walau lagunya cuma potongan:
+# mesin hanya memakai bagian yang dinyanyikan. Tautan dari situs lirik dan penanda seperti [Chorus]
+# dibuang sendiri. Baris berawalan # diabaikan.
+
