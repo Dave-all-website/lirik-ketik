@@ -1,6 +1,7 @@
 {
  "lagu": {
-  "mulai": 0.0
+  "mulai": 0.0,
+  "akhir": 80.6
  },
  "intro": 0.1,
  "baris": [
@@ -139,13 +140,7 @@
    ]
   },
   {
-   "kode": "  }"
-  },
-  {
-   "kode": ""
-  },
-  {
-   "kode": "  if (its.something(like, a).daydream) {",
+   "kode": "    its.something(like, a).daydream;",
    "kata": [
     66,
     70
@@ -177,12 +172,56 @@
    }
   },
   {
-   "kode": "    return and.maybe(thats, all).i(need);",
+   "kode": "    and.maybe(thats, all).i(need);",
    "kata": [
     85,
     90
    ],
    "saran": "maybe"
+  },
+  {
+   "kode": "    ill.wait(for, your).love;",
+   "kata": [
+    91,
+    95
+   ]
+  },
+  {
+   "kode": "    ill.wait(for, your).love;",
+   "kata": [
+    96,
+    100
+   ],
+   "garis": "wait",
+   "chip": {
+    "teks": "ts(2304): tak dikenal",
+    "jenis": "galat"
+   }
+  },
+  {
+   "kode": "  }"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  if (ill.wait(for, your).love) {",
+   "kata": [
+    101,
+    105
+   ],
+   "balon": {
+    "pada": "wait",
+    "teks": "(konstanta) wait: tak terhingga"
+   },
+   "kamera": "lebar"
+  },
+  {
+   "kode": "    return ill.wait(for, your).love;",
+   "kata": [
+    106,
+    110
+   ]
   },
   {
    "kode": "  }"
