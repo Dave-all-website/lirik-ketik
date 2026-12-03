@@ -1,0 +1,5 @@
+node_modules/
+ketik/out/
+*.mp4
+*.mp3
+*.wav

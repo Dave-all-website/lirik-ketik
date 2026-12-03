@@ -1,0 +1,148 @@
+{
+ "judul": "pulang.ts",
+ "proyek": "PERANTAU",
+ "tabLain": "rindu.ts",
+ "jejak": [
+  "src",
+  "rasa",
+  "pulang.ts",
+  "ƒ pulang"
+ ],
+ "cps": 11,
+ "intro": 1.7,
+ "baris": [
+  {
+   "kode": "// 02.14 — belum tidur lagi"
+  },
+  {
+   "kode": "async function pulang(aku: Perantau) {"
+  },
+  {
+   "kode": "  const rindu = await kota.ingat(\"rumah\");",
+   "popup": {
+    "setelah": "kota.in",
+    "pilihan": [
+     [
+      "ingat",
+      "(apa: string)"
+     ],
+     [
+      "ingkar",
+      "(janji: Janji)"
+     ],
+     [
+      "injak",
+      "readonly bumi"
+     ]
+    ]
+   }
+  },
+  {
+   "kode": "  if (rindu.terlalu(berat)) {",
+   "garis": "berat",
+   "chip": {
+    "teks": "rindu melebihi batas",
+    "jenis": "awas"
+   }
+  },
+  {
+   "kode": "    aku.pesan(tiket, { tujuan: \"ibu\" });",
+   "balon": {
+    "pada": "pesan",
+    "teks": "(metode) pesan(apa: Tiket, opsi): Janji"
+   }
+  },
+  {
+   "kode": "  }",
+   "kamera": "lebar"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  while (jalan.masihPanjang) {",
+   "ganti": {
+    "dari": "masihJauh",
+    "jadi": "masihPanjang"
+   }
+  },
+  {
+   "kode": "    aku.tetap(melangkah);",
+   "saran": "melangkah"
+  },
+  {
+   "kode": "    hujan.biarkan(turun);",
+   "popup": {
+    "setelah": "hujan.bi",
+    "pilihan": [
+     [
+      "biarkan",
+      "(turun: Air)"
+     ],
+     [
+      "bisikkan",
+      "(nama: string)"
+     ],
+     [
+      "bilang",
+      "(apa: Maaf)"
+     ]
+    ]
+   }
+  },
+  {
+   "kode": "  }",
+   "kamera": "lebar"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  try {"
+  },
+  {
+   "kode": "    ibu.masak(\"sayur asem\");",
+   "saran": "sayur asem",
+   "balon": {
+    "pada": "masak",
+    "teks": "(metode) masak(menu: string): Rindu"
+   }
+  },
+  {
+   "kode": "    aku.pulang(tepatWaktu);",
+   "pilih": "tepatWaktu"
+  },
+  {
+   "kode": "  } catch (macet) {",
+   "garis": "macet",
+   "chip": {
+    "teks": "macet: selalu",
+    "jenis": "galat"
+   }
+  },
+  {
+   "kode": "    return doa.kirim(dariJauh);",
+   "saran": "dariJauh"
+  },
+  {
+   "kode": "  }"
+  },
+  {
+   "kode": "}"
+  }
+ ],
+ "terminal": {
+  "awalan": "~/perantau → ",
+  "ketik": "bun run pulang.ts",
+  "keluaran": [
+   {
+    "teks": "menghitung jarak ke rumah… 1.284 km",
+    "jenis": "redup"
+   },
+   {
+    "teks": "✓ sampai — 1 pelukan, 0 galat",
+    "jenis": "ok"
+   }
+  ]
+ }
+}

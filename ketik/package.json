@@ -1,0 +1,7 @@
+{
+  "name": "kreatorlab-ketik-proyek",
+  "private": true,
+  "type": "module",
+  "scripts": { "buat": "node buat.mjs", "render": "node render.mjs" },
+  "dependencies": { "puppeteer-core": "^24.43.1", "three": "^0.181.2" }
+}
