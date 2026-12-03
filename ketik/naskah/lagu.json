@@ -1,0 +1,225 @@
+{
+ "lagu": {
+  "mulai": 0.0
+ },
+ "intro": 0.1,
+ "baris": [
+  {
+   "kode": "async function putar() {",
+   "siap": true
+  },
+  {
+   "kode": "  while (we()) {",
+   "kata": [
+    0,
+    0
+   ]
+  },
+  {
+   "kode": "    cant.be(friends, im).too(close);",
+   "kata": [
+    1,
+    6
+   ],
+   "saran": "friends"
+  },
+  {
+   "kode": "    we.meet(up, and).cling;",
+   "kata": [
+    7,
+    11
+   ],
+   "garis": "cling",
+   "chip": {
+    "teks": "ts(6133): tak pernah dibaca",
+    "jenis": "awas"
+   }
+  },
+  {
+   "kode": "    to.your(papers, and).pens;",
+   "kata": [
+    12,
+    16
+   ],
+   "saran": "papers"
+  },
+  {
+   "kode": "    wait.until(you, like).me(again);",
+   "kata": [
+    17,
+    22
+   ],
+   "pilih": "until"
+  },
+  {
+   "kode": "  }"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  if (we.play(your, love).love) {",
+   "kata": [
+    23,
+    27
+   ],
+   "garis": "play",
+   "chip": {
+    "teks": "galat: tak terdefinisi",
+    "jenis": "galat"
+   }
+  },
+  {
+   "kode": "    im.we(play, your).love;",
+   "kata": [
+    28,
+    32
+   ],
+   "balon": {
+    "pada": "play",
+    "teks": "(properti) play: string"
+   }
+  },
+  {
+   "kode": "    im.waiting(for, your).love;",
+   "kata": [
+    33,
+    37
+   ],
+   "popup": {
+    "setelah": "im.wa",
+    "pilihan": [
+     [
+      "waiting",
+      "(…: string)"
+     ],
+     [
+      "wait",
+      "(): void"
+     ],
+     [
+      "with",
+      "readonly"
+     ]
+    ]
+   }
+  },
+  {
+   "kode": "    love.im(waiting, for).your;",
+   "kata": [
+    38,
+    42
+   ],
+   "garis": "waiting",
+   "chip": {
+    "teks": "awas: bocor memori",
+    "jenis": "awas"
+   }
+  },
+  {
+   "kode": "    love();",
+   "kata": [
+    43,
+    43
+   ]
+  },
+  {
+   "kode": "    i.know(that, youre).made;",
+   "kata": [
+    44,
+    48
+   ],
+   "pilih": "youre"
+  },
+  {
+   "kode": "    i.dont(know, how).you;",
+   "kata": [
+    49,
+    53
+   ]
+  },
+  {
+   "kode": "  }"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  while (think.that(youre, still).here) {",
+   "kata": [
+    54,
+    58
+   ],
+   "balon": {
+    "pada": "think",
+    "teks": "(metode) think(lagi?: boolean): this"
+   },
+   "ganti": {
+    "dari": "play",
+    "jadi": "think"
+   }
+  },
+  {
+   "kode": "    i.know(that, youre).made;",
+   "kata": [
+    59,
+    63
+   ],
+   "saran": "youre"
+  },
+  {
+   "kode": "    something.ive(been, doing).i;",
+   "kata": [
+    64,
+    68
+   ],
+   "garis": "something",
+   "chip": {
+    "teks": "awas: janji menggantung",
+    "jenis": "awas"
+   }
+  },
+  {
+   "kode": "    know.a(few, times).i(see);",
+   "kata": [
+    69,
+    74
+   ],
+   "saran": "times"
+  },
+  {
+   "kode": "    return and.im(so, familiar).with(you);",
+   "kata": [
+    75,
+    80
+   ],
+   "pilih": "familiar"
+  },
+  {
+   "kode": "  }"
+  },
+  {
+   "kode": "}"
+  }
+ ],
+ "judul": "lagu.ts",
+ "proyek": "LAGU",
+ "tabLain": "lirik.ts",
+ "jejak": [
+  "src",
+  "lagu",
+  "lagu.ts",
+  "ƒ putar"
+ ],
+ "meta": {},
+ "terminal": {
+  "keluaran": [
+   {
+    "teks": "✓ selesai — 0 galat",
+    "jenis": "ok"
+   }
+  ],
+  "awalan": "~/lagu → ",
+  "ketik": "bun run lagu.ts"
+ }
+}

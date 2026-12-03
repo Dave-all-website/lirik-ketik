@@ -33,7 +33,7 @@ const url = `http://127.0.0.1:${server.address().port}/public/index.html?mode=re
 
 const browser = await puppeteer.launch({
   executablePath: CHROME, headless: 'new',
-  args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--hide-scrollbars', '--mute-audio'].filter(a => process.platform === 'darwin' || !a.includes('metal')),
+  args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--hide-scrollbars', '--mute-audio'].filter(a => process.platform === 'darwin' || !a.includes('metal')).concat(process.env.KETIK_CPU ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : []),
   defaultViewport: { width: W, height: H, deviceScaleFactor: 1 },
 });
 const done = async code => { await browser.close(); server.close(); process.exit(code); };
