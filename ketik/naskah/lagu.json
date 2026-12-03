@@ -5,43 +5,35 @@
  "intro": 0.1,
  "baris": [
   {
-   "kode": "async function putar() {",
+   "kode": "async function weCanTBeFriends() {",
    "siap": true
   },
   {
-   "kode": "  while (we()) {",
+   "kode": "  while (we.cant(be, friends)) {",
    "kata": [
     0,
-    0
+    3
    ]
   },
   {
-   "kode": "    cant.be(friends, im).too(close);",
+   "kode": "    but.id(like, to).just(pretend);",
    "kata": [
-    1,
-    6
+    4,
+    9
    ],
-   "saran": "friends"
+   "saran": "pretend"
   },
   {
-   "kode": "    we.meet(up, and).cling;",
+   "kode": "    you.cling(to, your).papers(and, pens);",
    "kata": [
-    7,
-    11
+    10,
+    16
    ],
-   "garis": "cling",
+   "garis": "papers",
    "chip": {
     "teks": "ts(6133): tak pernah dibaca",
     "jenis": "awas"
    }
-  },
-  {
-   "kode": "    to.your(papers, and).pens;",
-   "kata": [
-    12,
-    16
-   ],
-   "saran": "papers"
   },
   {
    "kode": "    wait.until(you, like).me(again);",
@@ -49,7 +41,7 @@
     17,
     22
    ],
-   "pilih": "until"
+   "saran": "until"
   },
   {
    "kode": "  }"
@@ -58,84 +50,92 @@
    "kode": ""
   },
   {
-   "kode": "  if (we.play(your, love).love) {",
+   "kode": "  if (wait.for(your, love)) {",
    "kata": [
     23,
-    27
+    26
    ],
-   "garis": "play",
+   "ganti": {
+    "dari": "papers",
+    "jadi": "wait"
+   },
+   "kamera": "lebar"
+  },
+  {
+   "kode": "    lolove.ill(wait, for).your(love);",
+   "kata": [
+    27,
+    32
+   ],
+   "garis": "lolove",
    "chip": {
     "teks": "galat: tak terdefinisi",
     "jenis": "galat"
    }
   },
   {
-   "kode": "    im.we(play, your).love;",
-   "kata": [
-    28,
-    32
-   ],
-   "balon": {
-    "pada": "play",
-    "teks": "(properti) play: string"
-   }
-  },
-  {
-   "kode": "    im.waiting(for, your).love;",
+   "kode": "    ill.wait(for, your).love;",
    "kata": [
     33,
     37
    ],
-   "popup": {
-    "setelah": "im.wa",
-    "pilihan": [
-     [
-      "waiting",
-      "(…: string)"
-     ],
-     [
-      "wait",
-      "(): void"
-     ],
-     [
-      "with",
-      "readonly"
-     ]
-    ]
+   "balon": {
+    "pada": "wait",
+    "teks": "(properti) wait: string"
    }
   },
   {
-   "kode": "    love.im(waiting, for).your;",
+   "kode": "    lolove.ill(wait, for).your(love);",
    "kata": [
     38,
-    42
-   ],
-   "garis": "waiting",
-   "chip": {
-    "teks": "awas: bocor memori",
-    "jenis": "awas"
-   }
-  },
-  {
-   "kode": "    love();",
-   "kata": [
-    43,
     43
-   ]
+   ],
+   "saran": "lolove"
   },
   {
-   "kode": "    i.know(that, youre).made;",
+   "kode": "  }"
+  },
+  {
+   "kode": ""
+  },
+  {
+   "kode": "  while (know.that(you, made).me) {",
    "kata": [
     44,
     48
    ],
-   "pilih": "youre"
+   "garis": "know",
+   "chip": {
+    "teks": "awas: bocor memori",
+    "jenis": "awas"
+   },
+   "ganti": {
+    "dari": "until",
+    "jadi": "know"
+   },
+   "kamera": "lebar"
   },
   {
-   "kode": "    i.dont(know, how).you;",
+   "kode": "    i.dont(like, how).you(paint, me);",
    "kata": [
     49,
-    53
+    55
+   ],
+   "saran": "paint"
+  },
+  {
+   "kode": "    yet.im(still, here).hanging;",
+   "kata": [
+    56,
+    60
+   ],
+   "pilih": "hanging"
+  },
+  {
+   "kode": "    not.what(you, made).me;",
+   "kata": [
+    61,
+    65
    ]
   },
   {
@@ -145,55 +145,44 @@
    "kode": ""
   },
   {
-   "kode": "  while (think.that(youre, still).here) {",
+   "kode": "  if (its.something(like, a).daydream) {",
    "kata": [
-    54,
-    58
+    66,
+    70
    ],
    "balon": {
-    "pada": "think",
-    "teks": "(metode) think(lagi?: boolean): this"
+    "pada": "something",
+    "teks": "(metode) something(lagi?: boolean): this"
    },
-   "ganti": {
-    "dari": "play",
-    "jadi": "think"
-   }
+   "kamera": "lebar"
   },
   {
-   "kode": "    i.know(that, youre).made;",
+   "kode": "    but.i(feel, so).seen(in, the).night;",
    "kata": [
-    59,
-    63
+    71,
+    78
    ],
-   "saran": "youre"
+   "saran": "night"
   },
   {
-   "kode": "    something.ive(been, doing).i;",
+   "kode": "    so.for(now, its).only(me);",
    "kata": [
-    64,
-    68
+    79,
+    84
    ],
-   "garis": "something",
+   "garis": "only",
    "chip": {
     "teks": "awas: janji menggantung",
     "jenis": "awas"
    }
   },
   {
-   "kode": "    know.a(few, times).i(see);",
+   "kode": "    return and.maybe(thats, all).i(need);",
    "kata": [
-    69,
-    74
+    85,
+    90
    ],
-   "saran": "times"
-  },
-  {
-   "kode": "    return and.im(so, familiar).with(you);",
-   "kata": [
-    75,
-    80
-   ],
-   "pilih": "familiar"
+   "saran": "maybe"
   },
   {
    "kode": "  }"
@@ -202,16 +191,19 @@
    "kode": "}"
   }
  ],
- "judul": "lagu.ts",
- "proyek": "LAGU",
- "tabLain": "lirik.ts",
+ "judul": "weCanTBeFriends.ts",
+ "proyek": "ARIANA GRANDE",
+ "tabLain": "arianaGrande.ts",
  "jejak": [
   "src",
-  "lagu",
-  "lagu.ts",
-  "ƒ putar"
+  "arianaGrande",
+  "weCanTBeFriends.ts",
+  "ƒ weCanTBeFriends"
  ],
- "meta": {},
+ "meta": {
+  "judul": "we can't be friends",
+  "artis": "Ariana Grande"
+ },
  "terminal": {
   "keluaran": [
    {
@@ -219,7 +211,7 @@
     "jenis": "ok"
    }
   ],
-  "awalan": "~/lagu → ",
-  "ketik": "bun run lagu.ts"
+  "awalan": "~/ariana-grande → ",
+  "ketik": "bun run weCanTBeFriends.ts"
  }
 }
